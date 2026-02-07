@@ -1,0 +1,17 @@
+{
+    "name": "mrclutch/electronic",
+    "autoload": {
+        "psr-4": {
+            "Mrclutch\\Electronic\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "Ghaith-ElHamwi",
+            "email": "ghaithhamwi123@outlook.com"
+        }
+    ],
+    "require": {
+        "symfony/var-dumper": "^6.4"
+    }
+}
